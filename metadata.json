@@ -1,0 +1,6 @@
+{
+  "name": "Image Colorization Using Deep Learning",
+  "description": "An interactive computer vision pipeline that automates grayscale-to-color transformation using deep learning and Gemini. Explore model architecture, visualize training loss/metrics (PSNR, SSIM), and colorize black-and-white images in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
